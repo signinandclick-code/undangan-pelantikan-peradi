@@ -44,14 +44,14 @@ window.PERADI_EVENT_DATA = {
     dpn: [
       {
         name: "Prof. Dr. Abdul Latif, S.H., M.Hum.",
-        role: "Dewan Pembina Peradi Profesional",
-        tier: "Dewan Pembina",
+        role: "Ketua Dewan Kehormatan DPN Peradi Profesional",
+        tier: "Dewan Kehormatan",
         photo: "assets/dpn-1-abdul-latif.jpg"
       },
       {
         name: "Prof. Dr. H. Fauzie Yusuf Hasibuan, S.H., M.Hum.",
-        role: "Ketua Dewan",
-        tier: "Pimpinan Dewan",
+        role: "Ketua Dewan Pembina DPN Peradi Profesional",
+        tier: "Dewan Pembina",
         photo: "assets/dpn-2-fauzie.jpg"
       },
       {
