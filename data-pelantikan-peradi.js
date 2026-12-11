@@ -23,8 +23,8 @@ window.PERADI_EVENT_DATA = {
       "DPD Kota Yogyakarta",
       "DPD Bantul",
       "DPD Sleman",
-      "DPD Kulonprogo",
-      "DPD Gunung Kidul",
+      "DPD Wates",
+      "DPD Wonosari",
       "DPD Kab. Wonogiri"
     ],
     letter: {
@@ -89,14 +89,14 @@ window.PERADI_EVENT_DATA = {
       },
       {
         name: "H. Afiq Anshori Ch., S.H.",
-        role: "Ketua DPD Peradi Profesional Kulonprogo",
-        region: "Kulonprogo",
+        role: "Ketua DPD Peradi Profesional Wates",
+        region: "Wates",
         photo: "assets/dpd-4-afiq.jpg"
       },
       {
         name: "Setyo Hadi Gunawan, S.H.",
-        role: "Ketua DPD Peradi Profesional Gunung Kidul",
-        region: "Gunung Kidul",
+        role: "Ketua DPD Peradi Profesional Wonosari",
+        region: "Wonosari",
         photo: "assets/dpd-5-setyo.jpg"
       },
       {
